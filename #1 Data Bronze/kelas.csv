@@ -1,0 +1,11 @@
+ID,MataKuliahKode,NamaKelas,Ruangan,Kapasitas,DosenPengampu
+1,1,Kls A,101,40,Dosen A
+2,1,Kls B,102,40,Dosen B
+3,2,Kls A,103,35,Dosen C
+4,2,Kls B,104,35,Dosen D
+5,3,Kls A,201,40,Dosen E
+6,4,Kls A,202,30,Dosen F
+7,5,Kls A,203,30,Dosen G
+8,6,Kls A,301,25,Dosen H
+9,7,Kls A,302,40,Dosen I
+10,8,Kls A,303,40,Dosen J
